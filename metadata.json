@@ -1,0 +1,8 @@
+{
+  "name": "Salonairee — Luxury Unisex Salon | Varanasi",
+  "description": "Premier luxury unisex beauty salon at Shop 23, 24 & 25 (Ground Floor), Vinayak Plaza (Tower-A), Maldahiya Crossing, Varanasi offering bespoke hair styling, bridal couture, Hydra facials, nail bar, and grooming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
